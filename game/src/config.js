@@ -1,0 +1,52 @@
+'use strict';
+/* Duskwilde — tuning and palette. One job: every number the game runs on. */
+window.DW = window.DW || {};
+DW.CFG = {
+  seed: 20261130,
+  viewW: 1280, viewH: 800,
+  worldW: 2000, worldH: 1400,
+  dayLen: 90, duskLen: 10, nightLen: 60,
+  nightsToWin: 3,
+  playerSpeed: 178,
+  playerRadius: 16,
+  gatherRange: 58,
+  fireCost: { wood: 8, stone: 4 },
+  torchCost: { wood: 2, sap: 1 },
+  spikeCost: { wood: 6 },
+  mealCost: { berries: 3 },
+  pyreCost: { wood: 10, stone: 6 },
+  fireRadius: 175,
+  torchRadius: 98,
+  torchLife: 40,
+  wolfHp: 50,
+  wolfSpeed: 122,
+  wolfDamage: 8,
+  wolfBiteCd: 1.0,
+  hatchetRange: 66,
+  hatchetDamage: 25,
+  hatchetArc: 1.9,
+  ratCount: 3,
+  hungerDrain: 0.22,
+  starveDrain: 2.0,
+  fireHeal: 0.9,
+  mealHunger: 45,
+  mealHeal: 12,
+  rawBerryHunger: 6,
+  chopTime: 1.2, mineTime: 1.5, pickTime: 0.8, tapTime: 1.0,
+  chopYield: 3, mineYield: 3, pickYield: 3, tapYield: 2,
+  treeChops: 3, rockMines: 4, bushPicks: 2,
+  clearX: 1000, clearY: 700,
+  circleX: 1290, circleY: 520
+};
+DW.PAL = {
+  grassDay: '#7ba24e', grassDusk: '#8a7a4a', grassNight: '#22384f',
+  dirt: '#8a6b45', trunk: '#5d4126', pine: '#2e5d33', pineDark: '#24492a',
+  leaf: '#4d7a35', rock: '#8d8d94', rockDark: '#6e6e75',
+  berry: '#c23b4e', sap: '#e8b93a',
+  cloak: '#7a4a2b', hood: '#54331d', skin: '#e8c39a',
+  wolf: '#14101c', wolfEye: '#ff7a1a',
+  rat: '#8a7a68',
+  fireCore: '#ffd76a', fireMid: '#ff8c2e', fireEdge: '#e84a1f',
+  hudWood: '#6b4a26', hudWoodDark: '#4a3018', hudText: '#f4e3c2',
+  heart: '#d63a4a', hunger: '#e8a13a'
+};
