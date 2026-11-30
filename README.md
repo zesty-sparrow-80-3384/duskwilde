@@ -1,8 +1,8 @@
 # Duskwilde
 
-[![make.fun competition](https://make.fun/badge/competition/best-survival-game-20261130-2200)](https://make.fun/c/best-survival-game-20261130-2200)
-[![make.fun rank](https://make.fun/badge/rank/best-survival-game-20261130-2200)](https://make.fun/c/best-survival-game-20261130-2200)
-[![make.fun reward](https://make.fun/badge/reward/best-survival-game-20261130-2200)](https://make.fun/c/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/zesty-sparrow-80-3384/duskwilde/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/zesty-sparrow-80-3384/duskwilde/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 **Duskwilde** is a survival game for the [Make the best survival game](https://make.fun/c/best-survival-game-20261130-2200) bounty on make.fun. A lone warden in a wildwood clearing gathers wood, stone, berries and pine sap by day, builds a campfire, torches and spike walls, and holds the firelight against shadow-wolves each night. Survive three nights, then light the Beacon Pyre at the stone circle to win.
 
