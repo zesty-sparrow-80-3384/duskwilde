@@ -98,6 +98,10 @@ async function main() {
   await send('Page.enable');
   await send('Runtime.enable');
   await send('Network.enable');
+  // Pin the viewport to exactly the canvas size: headless Chrome's default
+  // viewport height varies between launches (608 vs 660 seen), which
+  // letterboxes the canvas and makes screenshots differ run to run.
+  await send('Emulation.setDeviceMetricsOverride', { width: 1280, height: 800, deviceScaleFactor: 1, mobile: false });
   await send('Page.bringToFront');
 
   // ---- Interactive playtest (real keys, real loop) ----
@@ -171,16 +175,16 @@ async function main() {
   for (const s of shots) {
     await send('Page.navigate', { url: 'http://localhost:' + PORT + '/?shot=' + s.shot });
     await sleep(900);
-    const shot1 = await send('Page.captureScreenshot', { format: 'jpeg', quality: 80 });
+    const shot1 = await send('Page.captureScreenshot', { format: 'jpeg', quality: 80, clip: { x: 0, y: 0, width: 1280, height: 800, scale: 1 } });
     const buf1 = Buffer.from(shot1.data, 'base64');
-    const shot2 = await send('Page.captureScreenshot', { format: 'jpeg', quality: 80 });
+    const shot2 = await send('Page.captureScreenshot', { format: 'jpeg', quality: 80, clip: { x: 0, y: 0, width: 1280, height: 800, scale: 1 } });
     const buf2 = Buffer.from(shot2.data, 'base64');
     const h1 = createHash('sha256').update(buf1).digest('hex');
     const h2 = createHash('sha256').update(buf2).digest('hex');
     let buf = buf1, quality = 80;
     while (buf.length > 262144 && quality > 40) {
       quality -= 10;
-      const retry = await send('Page.captureScreenshot', { format: 'jpeg', quality });
+      const retry = await send('Page.captureScreenshot', { format: 'jpeg', quality, clip: { x: 0, y: 0, width: 1280, height: 800, scale: 1 } });
       buf = Buffer.from(retry.data, 'base64');
     }
     writeFileSync(join(REPO, 'screenshots', s.file), buf);
